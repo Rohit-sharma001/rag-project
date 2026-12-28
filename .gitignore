@@ -5,4 +5,5 @@ frontend/.env
 *.pyc
 backend/chroma_store/
 data/raw/
+data/uploads/
 .streamlit/secrets.toml
